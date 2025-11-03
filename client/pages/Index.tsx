@@ -100,7 +100,7 @@ export default function Index() {
                 </div>
                 <div className="absolute bottom-0 left-0 p-4 text-white sm:p-6">
                   <h1 className="text-balance text-2xl font-extrabold drop-shadow md:text-4xl">
-                    Welcome to DEWA Gen
+                    Welcome to DEWA AI
                   </h1>
                   <p className="mt-1 max-w-xl text-sm text-white/90 md:text-base">
                     Watch this quick video for how to use the site. The AI Assistant on the right adapts the page to your needs.

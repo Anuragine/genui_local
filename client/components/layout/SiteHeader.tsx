@@ -17,7 +17,7 @@ export default function SiteHeader() {
         <div className="flex items-center gap-3">
           <Link to="/" className="flex items-center gap-2">
             <div className="h-8 w-8 rounded-md bg-gradient-to-br from-emerald-500 to-teal-600" />
-            <span className="font-extrabold tracking-tight">DEWA Gen</span>
+            <span className="font-extrabold tracking-tight">DEWA AI</span>
           </Link>
           <nav className="ml-6 hidden items-center gap-4 text-sm md:flex">
             <a href="#video" className="text-muted-foreground hover:text-foreground">How it works</a>

@@ -68,7 +68,7 @@ export function ChatDockInline({ className = "" }: { className?: string }) {
     {
       id: "m0",
       role: "assistant",
-      text: "Welcome to DEWA Gen. Ask me anything — try 'pay my bill' or 'move-in'.",
+      text: "Welcome to DEWA AI. Ask me anything — try 'pay my bill' or 'move-in'.",
     },
   ]);
   const [text, setText] = useState("");

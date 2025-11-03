@@ -7,7 +7,13 @@ import { useGenUI } from "@/context/genui";
 const videoSrc =
   "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4";
 
-function SectionTitle({ title, subtitle }: { title: string; subtitle?: string }) {
+function SectionTitle({
+  title,
+  subtitle,
+}: {
+  title: string;
+  subtitle?: string;
+}) {
   return (
     <div className="mb-6 flex items-end justify-between gap-4">
       <div>
@@ -72,7 +78,10 @@ export default function Index() {
   return (
     <main className="flex-1">
       {/* Hero with instructional video */}
-      <section id="video" className="border-b bg-gradient-to-b from-emerald-50 to-transparent dark:from-emerald-950/20">
+      <section
+        id="video"
+        className="border-b bg-gradient-to-b from-emerald-50 to-transparent dark:from-emerald-950/20"
+      >
         <div className="container py-8 md:py-12">
           <div className="grid gap-6 md:grid-cols-5">
             <div className="md:col-span-5">
@@ -103,7 +112,8 @@ export default function Index() {
                     Welcome to DEWA AI
                   </h1>
                   <p className="mt-1 max-w-xl text-sm text-white/90 md:text-base">
-                    Watch this quick video for how to use the site. The AI Assistant on the right adapts the page to your needs.
+                    Watch this quick video for how to use the site. The AI
+                    Assistant on the right adapts the page to your needs.
                   </p>
                 </div>
               </div>
@@ -135,8 +145,13 @@ export default function Index() {
                 <CardTitle className="text-lg">{a.title}</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="min-h-12 text-sm text-muted-foreground">{a.desc}</p>
-                <Button className="mt-4 w-full" variant={a.key === intent ? "default" : "secondary"}>
+                <p className="min-h-12 text-sm text-muted-foreground">
+                  {a.desc}
+                </p>
+                <Button
+                  className="mt-4 w-full"
+                  variant={a.key === intent ? "default" : "secondary"}
+                >
                   {a.cta}
                 </Button>
               </CardContent>
@@ -153,7 +168,10 @@ export default function Index() {
       {/* Sustainability highlights */}
       <section id="sustain" className="border-t bg-muted/40 py-8 md:py-12">
         <div className="container">
-          <SectionTitle title="Sustainability" subtitle="Programs empowering a cleaner future" />
+          <SectionTitle
+            title="Sustainability"
+            subtitle="Programs empowering a cleaner future"
+          />
           <div className="grid gap-4 md:grid-cols-3">
             <Card>
               <CardHeader>
@@ -163,7 +181,9 @@ export default function Index() {
                 <p className="text-sm text-muted-foreground">
                   Generate your own clean energy and reduce your bill.
                 </p>
-                <Button className="mt-4" variant="outline">Learn more</Button>
+                <Button className="mt-4" variant="outline">
+                  Learn more
+                </Button>
               </CardContent>
             </Card>
             <Card>
@@ -174,7 +194,9 @@ export default function Index() {
                 <p className="text-sm text-muted-foreground">
                   Thousands of charging points across the city.
                 </p>
-                <Button className="mt-4" variant="outline">Find stations</Button>
+                <Button className="mt-4" variant="outline">
+                  Find stations
+                </Button>
               </CardContent>
             </Card>
             <Card>
@@ -185,7 +207,9 @@ export default function Index() {
                 <p className="text-sm text-muted-foreground">
                   Simple habits to save water and electricity daily.
                 </p>
-                <Button className="mt-4" variant="outline">Get tips</Button>
+                <Button className="mt-4" variant="outline">
+                  Get tips
+                </Button>
               </CardContent>
             </Card>
           </div>
@@ -194,7 +218,10 @@ export default function Index() {
 
       {/* Help */}
       <section id="help" className="container py-10">
-        <SectionTitle title="Need help?" subtitle="Our assistant and support team are here for you" />
+        <SectionTitle
+          title="Need help?"
+          subtitle="Our assistant and support team are here for you"
+        />
         <div className="flex flex-wrap items-center gap-3">
           <Button>Chat now</Button>
           <Button variant="secondary">Browse FAQs</Button>

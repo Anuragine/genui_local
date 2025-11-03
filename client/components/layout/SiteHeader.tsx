@@ -20,10 +20,30 @@ export default function SiteHeader() {
             <span className="font-extrabold tracking-tight">DEWA AI</span>
           </Link>
           <nav className="ml-6 hidden items-center gap-4 text-sm md:flex">
-            <a href="#video" className="text-muted-foreground hover:text-foreground">How it works</a>
-            <a href="#actions" className="text-muted-foreground hover:text-foreground">Services</a>
-            <a href="#sustain" className="text-muted-foreground hover:text-foreground">Sustainability</a>
-            <a href="#help" className="text-muted-foreground hover:text-foreground">Help</a>
+            <a
+              href="#video"
+              className="text-muted-foreground hover:text-foreground"
+            >
+              How it works
+            </a>
+            <a
+              href="#actions"
+              className="text-muted-foreground hover:text-foreground"
+            >
+              Services
+            </a>
+            <a
+              href="#sustain"
+              className="text-muted-foreground hover:text-foreground"
+            >
+              Sustainability
+            </a>
+            <a
+              href="#help"
+              className="text-muted-foreground hover:text-foreground"
+            >
+              Help
+            </a>
           </nav>
         </div>
         <div className="flex items-center gap-2">
